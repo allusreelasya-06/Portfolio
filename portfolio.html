@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Sree Lasya, Full Stack Developer and Computer Science Engineering student.">
+  <title>Sree Lasya | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#10243a;--blue:#2463eb;--blue2:#1749bd;--ink:#172638;--muted:#65758a;--line:#e5ebf2;--paper:#f6f8fb;--white:#fff;--shadow:0 18px 50px rgba(20,42,70,.08)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--white);line-height:1.65}a{color:inherit;text-decoration:none}.container{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{height:76px;position:sticky;top:0;z-index:20;background:rgba(255,255,255,.93);backdrop-filter:blur(14px);border-bottom:1px solid rgba(229,235,242,.85)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font:800 1.15rem Manrope,sans-serif;letter-spacing:-.04em;color:var(--navy)}.brand span{color:var(--blue)}.nav-links{display:flex;gap:27px;align-items:center;font-size:.9rem;color:#506176}.nav-links a:hover{color:var(--blue)}.menu{display:none;border:0;background:none;font-size:1.5rem;color:var(--navy)}
+    .hero{background:linear-gradient(115deg,#f5f8ff 0%,#fff 62%,#f1f6ff 100%);padding:105px 0 100px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #dce7fb;border-radius:50%;right:-160px;top:-190px;box-shadow:0 0 0 55px rgba(36,99,235,.025),0 0 0 110px rgba(36,99,235,.02)}.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:55px;align-items:center;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--blue);font-size:.82rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase}.eyebrow:before{content:"";width:25px;height:2px;background:var(--blue)}h1,h2,h3{font-family:Manrope,sans-serif;line-height:1.18;letter-spacing:-.04em}h1{font-size:clamp(2.8rem,6vw,4.8rem);margin:20px 0 15px;color:var(--navy)}h1 span{color:var(--blue)}.hero-lead{font-size:1.2rem;color:#52647a;margin:0 0 18px;font-weight:600}.hero-copy{max-width:650px;color:var(--muted);font-size:1.02rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:8px;font-weight:700;font-size:.92rem;transition:.2s;border:1px solid var(--blue)}.btn-primary{background:var(--blue);color:#fff;box-shadow:0 8px 20px rgba(36,99,235,.18)}.btn-primary:hover{background:var(--blue2);transform:translateY(-2px)}.btn-outline{color:var(--blue);background:#fff}.btn-outline:hover{background:#eff4ff;transform:translateY(-2px)}.initials-wrap{display:flex;justify-content:center}.initials{width:255px;height:255px;border-radius:32px;background:linear-gradient(145deg,#17385b,#2463eb);display:grid;place-items:center;color:white;font:800 5rem Manrope,sans-serif;box-shadow:0 25px 55px rgba(24,71,145,.22);position:relative}.initials:after{content:"";position:absolute;inset:13px;border:1px solid rgba(255,255,255,.28);border-radius:23px}.quick-facts{display:flex;gap:25px;flex-wrap:wrap;margin-top:35px}.fact strong{display:block;font:800 1.15rem Manrope;color:var(--navy)}.fact small{color:var(--muted)}
+    section{padding:88px 0}.section-head{margin-bottom:38px}.section-kicker{color:var(--blue);font-size:.78rem;text-transform:uppercase;letter-spacing:.13em;font-weight:800}.section-head h2{font-size:2.25rem;margin:9px 0 10px;color:var(--navy)}.section-head p{color:var(--muted);max-width:680px;margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}.about-text p{color:var(--muted);margin-top:0}.goal-box{background:#f2f6ff;border-left:4px solid var(--blue);padding:20px 22px;border-radius:0 10px 10px 0;margin-top:22px}.goal-box strong{color:var(--navy)}.highlights{display:grid;grid-template-columns:1fr 1fr;gap:14px}.highlight{padding:20px;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:0 5px 18px rgba(20,42,70,.03)}.highlight b{display:block;color:var(--navy);font:700 1rem Manrope;margin-bottom:5px}.highlight span{font-size:.88rem;color:var(--muted)}
+    .soft{background:var(--paper)}.education-card,.project-card,.cert-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:25px;box-shadow:var(--shadow)}.education-card{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}.education-card h3{margin:0 0 8px;font-size:1.12rem;color:var(--navy)}.education-card p{margin:4px 0;color:var(--muted)}.pill{display:inline-block;padding:6px 11px;background:#edf3ff;color:var(--blue);border-radius:99px;font-size:.78rem;font-weight:700;white-space:nowrap}
+    .skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill{padding:19px;border:1px solid var(--line);border-radius:11px;background:#fff;transition:.2s}.skill:hover{border-color:#b8ccfa;transform:translateY(-3px);box-shadow:var(--shadow)}.skill small{display:block;color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:7px}.skill strong{font:700 1rem Manrope;color:var(--navy)}
+    .project-card{max-width:850px;padding:0;overflow:hidden}.project-top{padding:28px 30px;background:linear-gradient(120deg,#10243a,#1d477b);color:#fff}.project-top .section-kicker{color:#a9c7ff}.project-top h3{font-size:1.6rem;margin:10px 0}.project-top p{color:#d7e3f4;margin:0}.project-body{padding:27px 30px}.project-body ul{padding-left:20px;color:var(--muted);margin:0 0 20px}.project-body li{padding:4px 0}.tags{display:flex;gap:8px;flex-wrap:wrap}.tags span{font-size:.78rem;font-weight:700;color:#31568f;background:#edf3ff;padding:6px 10px;border-radius:6px}
+    .cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.cert-card{display:flex;gap:14px;align-items:flex-start;box-shadow:none}.cert-icon{width:42px;height:42px;flex:none;display:grid;place-items:center;border-radius:10px;background:#edf3ff;color:var(--blue);font-weight:800}.cert-card h3{font-size:1rem;margin:1px 0 5px;color:var(--navy)}.cert-card p{font-size:.88rem;color:var(--muted);margin:0}
+    .profiles{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.profile{padding:20px;border:1px solid var(--line);border-radius:12px;display:flex;justify-content:space-between;align-items:center;transition:.2s}.profile:hover{border-color:#b8ccfa;transform:translateY(-3px)}.profile strong{color:var(--navy)}.profile span{font-size:.82rem;color:var(--blue)}
+    .contact-panel{background:var(--navy);color:#fff;border-radius:18px;padding:42px;display:grid;grid-template-columns:1.1fr .9fr;gap:35px}.contact-panel h2{font-size:2rem;margin:0 0 12px}.contact-panel p{color:#c3d0df;margin:0}.contact-list{display:grid;gap:13px}.contact-list a{color:#e8eff8;overflow-wrap:anywhere}.contact-list a:hover{color:#9fc0ff}.contact-label{display:block;color:#8da8c8;text-transform:uppercase;font-size:.7rem;letter-spacing:.12em;font-weight:800;margin-bottom:2px}
+    footer{padding:25px 0;color:var(--muted);font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+    @media(max-width:800px){.hero{padding:75px 0}.hero-grid,.about-grid,.contact-panel{grid-template-columns:1fr}.initials-wrap{justify-content:flex-start}.initials{width:190px;height:190px;font-size:3.8rem}.skills-grid{grid-template-columns:repeat(2,1fr)}.nav-links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:20px;box-shadow:var(--shadow);flex-direction:column;align-items:flex-start}.nav-links.open{display:flex}.menu{display:block}.cert-grid{grid-template-columns:1fr}.profiles{grid-template-columns:1fr}.contact-panel{padding:30px}}
+    @media(max-width:480px){.container{width:min(100% - 30px,1120px)}section{padding:65px 0}.hero{padding:60px 0}.quick-facts{gap:17px}.skills-grid,.highlights{grid-template-columns:1fr 1fr}.education-card{flex-direction:column}.section-head h2{font-size:1.9rem}.project-top,.project-body{padding:23px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home">SL<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="reveal">
+        <div class="eyebrow">Computer Science & Engineering</div>
+        <h1>Hello, I'm<br><span>Sree Lasya.</span></h1>
+        <p class="hero-lead">Full Stack Developer</p>
+        <p class="hero-copy">I enjoy building practical digital solutions, solving programming challenges, and continuously exploring software development and emerging technologies.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">Explore my work&nbsp; ↗</a>
+          <a class="btn btn-outline" href="resume.pdf" download>Download Resume&nbsp; ↓</a>
+        </div>
+        <div class="quick-facts">
+          <div class="fact"><strong>9.10</strong><small>Current CGPA</small></div>
+          <div class="fact"><strong>2028</strong><small>Expected graduation</small></div>
+          <div class="fact"><strong>3+</strong><small>Programming languages</small></div>
+        </div>
+      </div>
+      <div class="initials-wrap reveal"><div class="initials" aria-label="Sree Lasya initials">SL</div></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head reveal"><span class="section-kicker">Introduction</span><h2>About me</h2><p>A little about my interests, approach, and what motivates me.</p></div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I am a passionate Computer Science and Engineering student at <strong>Vignan's Lara Institute of Technology and Science</strong>, with a strong interest in software development, Artificial Intelligence, and Machine Learning.</p>
+          <p>I enjoy learning new technologies, solving programming challenges, and building practical projects that solve real-world problems. I have hands-on experience with C, Python, Java, HTML, CSS, JavaScript, and MySQL.</p>
+          <p>One of my key projects is a <strong>Personal Finance Tracker</strong>, a full-stack web application designed to manage income, expenses, and budgets using database management and web development technologies.</p>
+          <p>I am continuously improving my technical skills through certifications, coding platforms, and hands-on learning. I believe in continuous learning, teamwork, and turning ideas into meaningful solutions.</p>
+          <div class="goal-box"><strong>My Goal</strong><br>To become a skilled software engineer, explore emerging technologies, and contribute to innovative projects that make a difference.</div>
+        </div>
+        <div class="highlights reveal">
+          <div class="highlight"><b>Development</b><span>Interested in building useful web applications.</span></div>
+          <div class="highlight"><b>Problem solving</b><span>Practising coding and strengthening fundamentals.</span></div>
+          <div class="highlight"><b>AI & Machine Learning</b><span>Exploring emerging technologies and concepts.</span></div>
+          <div class="highlight"><b>Collaboration</b><span>Value teamwork, communication, and adaptability.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="education">
+    <div class="container">
+      <div class="section-head reveal"><span class="section-kicker">Academic background</span><h2>Education</h2><p>My academic journey and current qualification.</p></div>
+      <div class="education-card reveal">
+        <div><h3>Bachelor of Technology – Computer Science and Engineering</h3><p>Vignan's Lara Institute of Technology and Science, Vadlamudi</p><p>2024 – 2028</p></div>
+        <span class="pill">CGPA: 9.10</span>
+      </div>
+      <div class="education-card reveal" style="margin-top:14px">
+        <div><h3>Intermediate</h3><p>Sri Gouthami Junior College, Chirala</p><p>Completed in 2024</p></div>
+        <span class="pill">96.5%</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="section-head reveal"><span class="section-kicker">Technical toolkit</span><h2>Skills</h2><p>Technologies and core computer science subjects I am learning and working with.</p></div>
+      <div class="skills-grid">
+        <div class="skill reveal"><small>Programming</small><strong>Java</strong></div>
+        <div class="skill reveal"><small>Programming</small><strong>Python</strong></div>
+        <div class="skill reveal"><small>Programming</small><strong>C</strong></div>
+        <div class="skill reveal"><small>Web technology</small><strong>HTML</strong></div>
+        <div class="skill reveal"><small>Web technology</small><strong>CSS</strong></div>
+        <div class="skill reveal"><small>Database</small><strong>DBMS</strong></div>
+        <div class="skill reveal"><small>Core subject</small><strong>OOPS</strong></div>
+        <div class="skill reveal"><small>Core subject</small><strong>Data Structures</strong></div>
+      </div>
+      <p style="color:var(--muted);font-size:.88rem;margin-top:18px">Additional technologies used in my project: JavaScript and MySQL.</p>
+    </div>
+  </section>
+
+  <section class="soft" id="projects">
+    <div class="container">
+      <div class="section-head reveal"><span class="section-kicker">Selected work</span><h2>Projects</h2><p>Practical work that brings together programming, web development, and database concepts.</p></div>
+      <article class="project-card reveal">
+        <div class="project-top"><span class="section-kicker">Featured project</span><h3>Personal Finance Tracker</h3><p>A full-stack web application to manage income, expenses, and budgets.</p></div>
+        <div class="project-body">
+          <ul>
+            <li>Developed a full-stack web application to manage income, expenses, and budgets.</li>
+            <li>Implemented CRUD operations using REST APIs for transactions and budget management.</li>
+            <li>Designed a relational database schema with constraints for data consistency.</li>
+            <li>Built an interactive dashboard with balance, income, and expense tracking.</li>
+            <li>Integrated Chart.js for spending trends and category analysis.</li>
+            <li>Implemented budget monitoring with alerts for overspending.</li>
+          </ul>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span><span>Chart.js</span><span>REST APIs</span></div>
+        </div>
+      </article>
+      <p style="font-size:.85rem;color:var(--muted);margin-top:15px">Project repository: <a href="https://github.com/allusreelasya-06" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">View GitHub profile ↗</a> (add the direct project repository link when available).</p>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <div class="container">
+      <div class="section-head reveal"><span class="section-kicker">Learning & development</span><h2>Certifications</h2><p>Courses and learning programs listed in my resume.</p></div>
+      <div class="cert-grid">
+        <div class="cert-card reveal"><div class="cert-icon">AWS</div><div><h3>Amazon Web Services</h3><p>Fundamentals of Artificial Intelligence and Machine Learning; Developing Machine Learning Solutions; Essentials of Prompt Engineering.</p></div></div>
+        <div class="cert-card reveal"><div class="cert-icon">N</div><div><h3>NPTEL</h3><p>Database Management System.</p></div></div>
+        <div class="cert-card reveal"><div class="cert-icon">T</div><div><h3>TCS iON</h3><p>Career Edge – Young Professional course.</p></div></div>
+        <div class="cert-card reveal"><div class="cert-icon">C</div><div><h3>Cisco Networking Academy</h3><p>Python Essentials Courses.</p></div></div>
+        <div class="cert-card reveal"><div class="cert-icon">I</div><div><h3>Infosys SpringBoard</h3><p>Basics of Python.</p></div></div>
+        <div class="cert-card reveal"><div class="cert-icon">+</div><div><h3>Participation</h3><p>Participated in college-level codethons.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="profiles">
+    <div class="container">
+      <div class="section-head reveal"><span class="section-kicker">Let's connect & code</span><h2>Coding profiles</h2><p>Find me on these platforms.</p></div>
+      <div class="profiles">
+        <a class="profile reveal" href="https://leetcode.com/u/allusreelasya/" target="_blank" rel="noopener"><strong>LeetCode</strong><span>View profile ↗</span></a>
+        <a class="profile reveal" href="https://www.geeksforgeeks.org/user/allusreelasya/" target="_blank" rel="noopener"><strong>GeeksforGeeks</strong><span>View profile ↗</span></a>
+        <a class="profile reveal" href="https://www.codechef.com/users/lasya060907" target="_blank" rel="noopener"><strong>CodeChef</strong><span>View profile ↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-panel reveal">
+        <div><span class="section-kicker" style="color:#9fc0ff">Get in touch</span><h2>Let's build something meaningful.</h2><p>I am open to internship and placement opportunities, collaboration, and connecting with people who enjoy building and learning.</p></div>
+        <div class="contact-list">
+          <div><span class="contact-label">Email</span><a href="mailto:sreelasya060907@gmail.com">sreelasya060907@gmail.com</a></div>
+          <div><span class="contact-label">Phone</span><a href="tel:+918639400360">+91 8639400360</a></div>
+          <div><span class="contact-label">LinkedIn</span><a href="https://www.linkedin.com/in/allu-sree-lasya-0b707a379" target="_blank" rel="noopener">linkedin.com/in/allu-sree-lasya-0b707a379 ↗</a></div>
+          <div><span class="contact-label">GitHub</span><a href="https://github.com/allusreelasya-06" target="_blank" rel="noopener">github.com/allusreelasya-06 ↗</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="container footer-inner"><span>© <span id="year"></span> Sree Lasya. All rights reserved.</span><span>Designed with purpose · Built with HTML, CSS & JavaScript</span></div></footer>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
+  menuBtn.addEventListener("click", () => navLinks.classList.toggle("open"));
+  navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => navLinks.classList.remove("open")));
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold: 0.12});
+  document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
